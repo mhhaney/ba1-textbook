@@ -1,0 +1,22 @@
+# Quarto generated files
+/.quarto/
+/_book/
+
+# RStudio and R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
+
+# Local environment variables and credentials
+.env

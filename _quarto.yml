@@ -1,0 +1,46 @@
+project:
+  type: book
+
+book:
+  title: "Business Analytics I"
+  author: "Mark Haney"
+  search: true
+
+  chapters:
+    - index.qmd
+
+    - part: "Data and Probability"
+      chapters:
+        - chapters/01-understanding-data.qmd
+        - chapters/02-probability.qmd
+        - chapters/03-random-outcomes.qmd
+        - chapters/04-normal-distribution.qmd
+
+    - part: "Sampling and Sampling Distributions"
+      chapters:
+        - chapters/05-populations-and-samples.qmd
+        - chapters/06-sampling-variability.qmd
+        - chapters/07-central-limit-theorem.qmd
+
+    - part: "Statistical Inference"
+      chapters:
+        - chapters/08-estimation.qmd
+        - chapters/09-confidence-intervals.qmd
+        - chapters/10-hypothesis-testing.qmd
+        - chapters/11-hypothesis-test-applications.qmd
+        - chapters/12-comparing-populations.qmd
+
+    - part: "Regression"
+      chapters:
+        - chapters/13-simple-linear-regression.qmd
+        - chapters/14-evaluating-regression.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3
+
+
+
